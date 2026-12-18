@@ -1,4 +1,6 @@
 # Presentación en Gamma
+ [Convivencia-digital-intervenir-antes-de-que-escale.pdf](https://github.com/user-attachments/files/36565576/Convivencia-digital-intervenir-antes-de-que-escale.pdf)
+
 
 - **Enlace público de Gamma:**
 
